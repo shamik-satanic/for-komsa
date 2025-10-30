@@ -1,0 +1,94 @@
+[0] Patient 1 arrived (healthy)
+    -> Entered exam room
+[0] Doctor 1 started consultation with Patient 1 (4 units)
+[1] Patient 2 arrived (healthy)
+    -> Entered exam room
+[1] Doctor 2 started consultation with Patient 2 (3 units)
+[2] Patient 3 arrived (sick)
+    -> Entered exam room
+[3] Patient 4 arrived (sick)
+    -> Entered exam room
+[4] Doctor 1 started consultation with Patient 3 (4 units)
+[4] Doctor 2 started consultation with Patient 4 (2 units)
+[5] Patient 5 arrived (healthy)
+    -> Entered exam room
+[6] Doctor 2 started consultation with Patient 5 (4 units)
+[8] Patient 6 arrived (healthy)
+    -> Entered exam room
+[8] Doctor 1 started consultation with Patient 6 (5 units)
+[9] Patient 7 arrived (sick)
+    -> Entered exam room
+[10] Doctor 2 started consultation with Patient 7 (3 units)
+[12] Patient 8 arrived (healthy)
+    -> Entered exam room
+[13] Doctor 1 started consultation with Patient 8 (3 units)
+[13] Doctor 2 finished consultation
+[15] Patient 9 arrived (sick)
+    -> Entered exam room
+[15] Doctor 2 started consultation with Patient 9 (2 units)
+[16] Patient 10 arrived (healthy)
+    -> Entered exam room
+[16] Doctor 1 started consultation with Patient 10 (4 units)
+[17] Patient 11 arrived (sick)
+    -> Entered exam room
+[17] Doctor 2 started consultation with Patient 11 (4 units)
+[19] Patient 12 arrived (healthy)
+    -> Entered exam room
+[20] Doctor 1 started consultation with Patient 12 (1 units)
+[21] Doctor 1 finished consultation
+[21] Doctor 2 finished consultation
+[22] Patient 13 arrived (healthy)
+    -> Entered exam room
+[22] Doctor 1 started consultation with Patient 13 (4 units)
+[25] Patient 14 arrived (healthy)
+    -> Entered exam room
+[25] Doctor 2 started consultation with Patient 14 (3 units)
+[26] Patient 15 arrived (healthy)
+    -> Entered exam room
+[26] Doctor 1 started consultation with Patient 15 (5 units)
+[28] Doctor 2 finished consultation
+[29] Patient 16 arrived (sick)
+    -> Entered exam room
+[29] Doctor 2 started consultation with Patient 16 (2 units)
+[31] Patient 17 arrived (sick)
+    -> Entered exam room
+[31] Doctor 1 started consultation with Patient 17 (4 units)
+[31] Doctor 2 finished consultation
+[32] Patient 18 arrived (sick)
+    -> Entered exam room
+[32] Doctor 2 started consultation with Patient 18 (4 units)
+[33] Patient 19 arrived (sick)
+    -> Entered exam room
+[34] Patient 20 arrived (sick)
+    -> Entered exam room
+[35] Patient 21 arrived (healthy)
+    -> Joined queue (1)
+[35] Doctor 1 started consultation with Patient 19 (1 units)
+[36] Doctor 1 started consultation with Patient 20 (4 units)
+[36] Doctor 2 finished consultation
+[36] Patient 21 entered room from queue
+[37] Patient 22 arrived (healthy)
+    -> Entered exam room
+[37] Doctor 2 started consultation with Patient 21 (5 units)
+[40] Patient 23 arrived (healthy)
+    -> Entered exam room
+[40] Doctor 1 started consultation with Patient 22 (3 units)
+[42] Patient 24 arrived (sick)
+    -> Joined queue (1)
+    -> Infection will spread in 3 time units
+[42] Queue infected! Newly sick: 0
+[42] Doctor 2 started consultation with Patient 23 (1 units)
+[42] Patient 24 entered room from queue
+[43] Doctor 1 started consultation with Patient 24 (4 units)
+[43] Doctor 2 finished consultation
+[45] Patient 25 arrived (healthy)
+    -> Entered exam room
+[45] Doctor 2 started consultation with Patient 25 (3 units)
+[46] Patient 26 arrived (healthy)
+    -> Entered exam room
+[47] Patient 27 arrived (healthy)
+    -> Entered exam room
+[47] Doctor 1 started consultation with Patient 26 (2 units)
+[48] Doctor 2 started consultation with Patient 27 (1 units)
+[49] Doctor 1 finished consultation
+[49] Doctor 2 finished consultation

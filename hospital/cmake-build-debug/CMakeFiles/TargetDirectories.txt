@@ -1,0 +1,3 @@
+C:/Users/шамиль/Desktop/1year/2term/A&S/hospital/cmake-build-debug/CMakeFiles/hospital.dir
+C:/Users/шамиль/Desktop/1year/2term/A&S/hospital/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/шамиль/Desktop/1year/2term/A&S/hospital/cmake-build-debug/CMakeFiles/rebuild_cache.dir

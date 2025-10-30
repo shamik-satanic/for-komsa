@@ -1,0 +1,5 @@
+# ninja log v6
+2	185	7835560544749153	build.ninja	105bd62e9ab3090f
+1	3380	7835556609060978	CMakeFiles/fraction.dir/main.cpp.obj	9bf364509aa02cc2
+6	2064	7835566627896802	CMakeFiles/fraction.dir/fraction.cpp.obj	53a951a826e71931
+2065	2236	7835566648478003	fraction.exe	190fe07fc67eda64

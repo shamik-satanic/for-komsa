@@ -1,0 +1,3 @@
+C:/Users/шамиль/Desktop/for komsa/mmorpg/cmake-build-debug/CMakeFiles/mmorpg.dir
+C:/Users/шамиль/Desktop/for komsa/mmorpg/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/шамиль/Desktop/for komsa/mmorpg/cmake-build-debug/CMakeFiles/rebuild_cache.dir
